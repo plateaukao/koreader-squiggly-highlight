@@ -9,6 +9,9 @@ since both render through `ReaderView:drawHighlightRect()`. The wave is
 drawn as 1px rectangle segments stepped along a sine curve (KOReader's
 blitbuffer has no native line/curve primitive).
 
+<img width="684" height="419" alt="image" src="https://github.com/user-attachments/assets/5a4bfa53-2c4b-447f-95d1-9e9093b991bf" />
+
+
 ## Install
 
 Copy `2-squiggly-highlight.lua` into KOReader's patches directory:
